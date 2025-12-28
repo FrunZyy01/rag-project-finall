@@ -3,14 +3,15 @@ version: "3.8"
 services:
   n8n:
     image: n8nio/n8n:latest
-    container_name: n8n
+    container_name: n8n-2
     restart: always
     ports:
-      - "5678:5678"
+      - "5679:5678"
     environment:
-      - N8N_HOST=ventriloquistic-holden-acapnial.ngrok-free.dev
+      - N8N_HOST=nonrhyming-geoffrey-thermoclinal.ngrok-free.dev
       - N8N_PROTOCOL=https
-      - WEBHOOK_URL=https://ventriloquistic-holden-acapnial.ngrok-free.dev/
+      - WEBHOOK_URL=https://nonrhyming-geoffrey-thermoclinal.ngrok-free.dev
+      - N8N_EDITOR_BASE_URL=https://nonrhyming-geoffrey-thermoclinal.ngrok-free.dev
       - N8N_PORT=5678
       - TZ=Asia/Jakarta
     volumes:
