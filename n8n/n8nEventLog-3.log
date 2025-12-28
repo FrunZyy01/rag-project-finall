@@ -1,2 +1,0 @@
-{"__type":"$$EventMessageAudit","id":"080cc134-0b4d-4b3e-935d-116892e23e43","ts":"2025-12-23T02:08:57.236-05:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"033ed1fb-5e37-49cd-a4d2-c831e1b7ecc8","_email":"alanfariuz881@gmail.com","_firstName":"Alan","_lastName":"fariuz","globalRole":"global:owner","authenticationMethod":"email"}}
-{"__type":"$$EventMessageConfirm","confirm":"080cc134-0b4d-4b3e-935d-116892e23e43","ts":"2025-12-23T02:08:57.237-05:00","source":{"id":"0","name":"eventBus"}}

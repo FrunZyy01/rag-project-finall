@@ -1,0 +1,18 @@
+tunnel: "meix-laptop"
+tunnel_id: "336e576a-3e5e-45a4-af53-30c091dbdafd"
+
+ingress:
+  # Rule 1: N8N Workflow Editor
+  - hostname: n8n.meix.my.id
+    service: http://localhost:5679
+
+  # Rule 2: Webhook Endpoint (Telegram Bot)
+  - hostname: webhook.meix.my.id
+    service: http://localhost:5679
+
+  # Rule 3: WebApp Frontend (Login Page)
+  - hostname: app.meix.my.id
+    service: http://localhost:3000
+
+  # Catch-all
+  - service: http_status:404
